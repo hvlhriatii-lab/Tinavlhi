@@ -1,2 +1,2 @@
 # Tinavlhi
-He likes chessr
+He likes chess
